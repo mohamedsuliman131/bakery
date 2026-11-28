@@ -6,7 +6,7 @@ A modern and responsive **Bakery Website** designed to showcase bakery products 
 
 ## 🚀 Live Demo 🔗
 
-[Visit BEKARY Website](https://bakery-smoky-eight.vercel.app)
+[Visit BEKARY Website](https://bakery-sand-xi.vercel.app)
 
 ---
 
