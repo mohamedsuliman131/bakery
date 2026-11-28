@@ -42,4 +42,3 @@ Bakery Website (Frontend Development)
 - Developed as a frontend web development project.
 - Focused on visual presentation and responsive design.
 - Designed to provide a smooth browsing experience.
-- Deployed using Netlify.
