@@ -17,3 +17,20 @@ document.querySelectorAll('.nav-links a').forEach(link => {
 window.addEventListener('scroll', () => {
     header.classList.toggle('scrolled', window.scrollY > 40);
 });
+
+const sections = document.querySelectorAll('header[id], section[id]');
+const navItems = document.querySelectorAll('.nav-links a');
+
+window.addEventListener('scroll', () => {
+    let currentSection = 'header';
+
+    sections.forEach(section => {
+        if (window.scrollY >= section.offsetTop - 120) {
+            currentSection = section.id;
+        }
+    });
+
+    navItems.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${currentSection}`);
+    });
+});
